@@ -1,0 +1,134 @@
+.warna1 {
+  background-color: #876445;
+}
+
+.warna2 {
+  background-color: #ca965c;
+}
+
+.warna3 {
+  background-color: #eec373;
+}
+
+.warna4 {
+  background-color: #f4dfba;
+}
+
+.warna5{
+  background-color: #404258;
+}
+
+.warna6{
+  background-color: #474E68;
+}
+
+.warna7{
+ background-color: #50577A;
+}
+
+.warna8{
+  background-color: #6B728E;
+}
+
+.banner {
+  height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("../image/bannerskuljpg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.highlighted-kategori{
+  /* border: solid; */
+  height: 250px;
+}
+
+.kategori-baju-pria{
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("../image/1.jpg");
+  background-size: cover;
+  /* background-repeat: no-repeat; */
+  background-position: center;
+}
+
+.kategori-baju-wanita{
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("../image/2.jpg");
+  background-size: cover;
+  /* background-repeat: no-repeat; */
+  background-position: center;
+}
+
+.kategori-sepatu{
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("../image/3.jpg");
+  background-size: cover;
+  /* background-repeat: no-repeat; */
+  background-position: center;
+}
+
+.no-decoration{
+  text-decoration: none;
+  color: white;
+}
+
+.no-decoration:hover{
+  color: #eec373;
+}
+
+.text-harga{
+  font-size: 22px;
+  color: #f4dfba;
+}
+
+.image-box{
+  height: 250px;
+}
+
+.image-box img{
+  height: 130%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.content-subscribe{
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.content-subscribe a{
+  color: #f4dfba;
+}
+
+.banner2{
+  height: 50vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("../image/cod.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.produk-terkait-image{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.btn-masuk{
+  background-color: #666;
+  color: #fff;
+}
+
+.btn-masuk:hover{
+  background-color: #444;
+  color: #fff;
+}
+
+.bg-shadow{
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4));
+}
+
+.btn-buy{
+  color: #fff;
+}
+.btn-buy:hover{
+  color: #eec373;
+}
